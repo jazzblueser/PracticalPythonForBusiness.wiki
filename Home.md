@@ -1,6 +1,6 @@
 Welcome to the PracticalPythonForBusiness wiki!
 
-Courses
+Lectures
 
 1. Target audience
 1. What is python
