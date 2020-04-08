@@ -7,5 +7,5 @@ Courses
 1. Install python
 1. Hello World
 1. print
-1. basic variables
-1. working with files
+1. Basic variables
+1. Working with files
